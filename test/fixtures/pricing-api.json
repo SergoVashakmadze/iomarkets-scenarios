@@ -2,13 +2,13 @@
   "models": [
     {
       "id": "small",
-      "input_usd_per_m": 0.5,
-      "output_usd_per_m": 2
+      "price_input": 0.5,
+      "price_output": 2
     },
     {
       "id": "large",
-      "input_usd_per_m": 3,
-      "output_usd_per_m": 15
+      "price_input": 3,
+      "price_output": 15
     }
   ]
 }

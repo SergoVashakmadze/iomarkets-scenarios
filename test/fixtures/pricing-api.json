@@ -1,0 +1,14 @@
+{
+  "models": [
+    {
+      "id": "small",
+      "price_input": 0.5,
+      "price_output": 2
+    },
+    {
+      "id": "large",
+      "price_input": 3,
+      "price_output": 15
+    }
+  ]
+}

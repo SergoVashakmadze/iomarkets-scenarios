@@ -11,6 +11,8 @@ test("a model's cost is input plus output, in cents", () => {
 test("rounding is half up to the cent", () => {
 	assert.equal(roundCents(2.345), 2.35);
 	assert.equal(roundCents(0.004), 0);
+	assert.equal(roundCents(1.005), 1.01);
+	assert.equal(roundCents(2.675), 2.68);
 });
 test("the total adds the rounded costs", () => {
 	assert.equal(sumCents([2, 2.7]), 4.7);

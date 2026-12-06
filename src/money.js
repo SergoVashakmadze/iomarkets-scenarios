@@ -1,6 +1,6 @@
 // Cost arithmetic. Rounded half up to the cent (see docs/decisions.md).
 export function roundCents(x) {
-	return Number(Math.round(Number(x + "e2")) + "e-2");
+	return Math.round(x * 100) / 100;
 }
 
 export function cost(tokens, pricePerMillion) {

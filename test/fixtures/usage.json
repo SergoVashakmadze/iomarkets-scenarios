@@ -1,8 +1,8 @@
 [
   {
     "model": "small",
-    "input_tokens": "1,200,000",
-    "output_tokens": "300,000"
+    "input_tokens": 1200000,
+    "output_tokens": 300000
   },
   {
     "model": "large",
@@ -11,7 +11,7 @@
   },
   {
     "model": "small",
-    "input_tokens": "800,000",
+    "input_tokens": 800000,
     "output_tokens": 200000
   }
 ]
